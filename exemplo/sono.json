@@ -1,0 +1,68 @@
+{
+  "entries": [
+    {
+      "date": "2026-12-10",
+      "bedtime": "23:20",
+      "wake": "06:50",
+      "quality": 4,
+      "awakenings": 1,
+      "screen_min": 20,
+      "caffeine_h": 9
+    },
+    {
+      "date": "2026-12-11",
+      "bedtime": "23:45",
+      "wake": "06:40",
+      "quality": 3,
+      "awakenings": 2,
+      "screen_min": 55,
+      "caffeine_h": 7
+    },
+    {
+      "date": "2026-12-12",
+      "bedtime": "00:40",
+      "wake": "07:30",
+      "quality": 3,
+      "awakenings": 2,
+      "screen_min": 70,
+      "caffeine_h": 5
+    },
+    {
+      "date": "2026-12-13",
+      "bedtime": "23:10",
+      "wake": "06:55",
+      "quality": 4,
+      "awakenings": 0,
+      "screen_min": 15,
+      "caffeine_h": -1
+    },
+    {
+      "date": "2026-12-14",
+      "bedtime": "23:05",
+      "wake": "07:05",
+      "quality": 5,
+      "awakenings": 0,
+      "screen_min": 10,
+      "caffeine_h": 10
+    },
+    {
+      "date": "2026-12-15",
+      "bedtime": "23:55",
+      "wake": "06:45",
+      "quality": 3,
+      "awakenings": 3,
+      "screen_min": 60,
+      "caffeine_h": 4
+    },
+    {
+      "date": "2026-12-16",
+      "bedtime": "23:15",
+      "wake": "07:00",
+      "quality": 4,
+      "awakenings": 1,
+      "screen_min": 25,
+      "caffeine_h": 8
+    }
+  ],
+  "target_h": 8
+}
